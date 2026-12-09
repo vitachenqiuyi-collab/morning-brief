@@ -1,7 +1,7 @@
 {
   "title": "环球出行晨报",
   "date": "2026-12-09",
-  "generatedAt": "2026年12月9日 00:57 (Asia/Shanghai)",
+  "generatedAt": "2026年12月9日 20:10 (Asia/Shanghai)",
   "headline": {
     "title": "民航运输保障企业",
     "source": "中国民航局",
@@ -10,7 +10,7 @@
     "publishedAt": 1796702400000,
     "category": "flight",
     "publishedLabel": "12/8",
-    "score": 60
+    "score": 32
   },
   "categories": {
     "flight": [],
@@ -23,7 +23,7 @@
         "publishedAt": 1796702400000,
         "category": "visa",
         "publishedLabel": "12/8",
-        "score": 60
+        "score": 32
       },
       {
         "title": "Individuals",
@@ -33,7 +33,7 @@
         "publishedAt": 1796702400000,
         "category": "visa",
         "publishedLabel": "12/8",
-        "score": 60
+        "score": 32
       },
       {
         "title": "Waiting time",
@@ -43,7 +43,7 @@
         "publishedAt": 1796702400000,
         "category": "visa",
         "publishedLabel": "12/8",
-        "score": 60
+        "score": 32
       },
       {
         "title": "Appointments",
@@ -53,7 +53,7 @@
         "publishedAt": 1796702400000,
         "category": "visa",
         "publishedLabel": "12/8",
-        "score": 60
+        "score": 32
       }
     ],
     "international": [],
