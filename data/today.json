@@ -1,16 +1,16 @@
 {
   "title": "环球出行晨报",
   "date": "2026-12-11",
-  "generatedAt": "2026年12月11日 05:05 (Asia/Shanghai)",
+  "generatedAt": "2026年12月11日 23:57 (Asia/Shanghai)",
   "headline": {
     "title": "民航运输保障企业",
     "source": "中国民航局",
     "url": "http://www.caac.gov.cn/GYMH/MHGK/BZQY/",
     "summary": "ICP备案编号：京ICP备19046468号 京公网安备11010102007643号 政府网站识别码：bm70000001",
-    "publishedAt": 1796702400000,
+    "publishedAt": 1796961600000,
     "category": "flight",
-    "publishedLabel": "12/8",
-    "score": 32
+    "publishedLabel": "12/11",
+    "score": 60
   },
   "categories": {
     "flight": [],
@@ -23,7 +23,7 @@
         "publishedAt": 1796702400000,
         "category": "visa",
         "publishedLabel": "12/8",
-        "score": 32
+        "score": 10
       },
       {
         "title": "Individuals",
@@ -33,7 +33,7 @@
         "publishedAt": 1796702400000,
         "category": "visa",
         "publishedLabel": "12/8",
-        "score": 32
+        "score": 10
       },
       {
         "title": "Waiting time",
@@ -43,7 +43,7 @@
         "publishedAt": 1796702400000,
         "category": "visa",
         "publishedLabel": "12/8",
-        "score": 32
+        "score": 10
       },
       {
         "title": "Appointments",
@@ -53,7 +53,7 @@
         "publishedAt": 1796702400000,
         "category": "visa",
         "publishedLabel": "12/8",
-        "score": 32
+        "score": 10
       }
     ],
     "international": [],
