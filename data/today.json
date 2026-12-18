@@ -1,20 +1,30 @@
 {
   "title": "环球出行晨报",
   "date": "2026-12-18",
-  "generatedAt": "2026年12月18日 14:01 (Asia/Shanghai)",
+  "generatedAt": "2026年12月18日 19:29 (Asia/Shanghai)",
   "headline": {
-    "title": "Skip to main content",
-    "source": "冰岛移民局",
-    "url": "https://island.is/en/o/directorate-of-immigration/news#main-content",
-    "summary": "Ísland.is er upplýsinga- og þjónustuveita opinberra aðila á Íslandi. Þar getur fólk og fyrirtæki fengið upplýsingar og notið margvíslegrar þjónustu hjá opinberum aðilum á einum stað í gegnum eina gátt.",
-    "publishedAt": 1797307200000,
+    "title": "国家移民管理局新推6项政策措施支持高标准建设海南自由贸易港",
+    "source": "国家移民管理局",
+    "url": "https://www.nia.gov.cn/n897453/c1832164/content.html",
+    "summary": "国家移民管理局今天发布公告，决定推出6项政策措施，更好服务支持高标准建设海南自由贸易港。",
+    "publishedAt": 1797480000000,
     "category": "visa",
-    "publishedLabel": "12/15",
-    "score": 10
+    "publishedLabel": "12/17",
+    "score": 40
   },
   "categories": {
     "flight": [],
     "visa": [
+      {
+        "title": "Skip to main content",
+        "source": "冰岛移民局",
+        "url": "https://island.is/en/o/directorate-of-immigration/news#main-content",
+        "summary": "Ísland.is er upplýsinga- og þjónustuveita opinberra aðila á Íslandi. Þar getur fólk og fyrirtæki fengið upplýsingar og notið margvíslegrar þjónustu hjá opinberum aðilum á einum stað í gegnum eina gátt.",
+        "publishedAt": 1797307200000,
+        "category": "visa",
+        "publishedLabel": "12/15",
+        "score": 10
+      },
       {
         "title": "Individuals",
         "source": "冰岛移民局",
@@ -39,16 +49,6 @@
         "title": "Appointments",
         "source": "冰岛移民局",
         "url": "https://island.is/en/o/directorate-of-immigration/appointments",
-        "summary": "Ísland.is er upplýsinga- og þjónustuveita opinberra aðila á Íslandi. Þar getur fólk og fyrirtæki fengið upplýsingar og notið margvíslegrar þjónustu hjá opinberum aðilum á einum stað í gegnum eina gátt.",
-        "publishedAt": 1797307200000,
-        "category": "visa",
-        "publishedLabel": "12/15",
-        "score": 10
-      },
-      {
-        "title": "Applications and forms",
-        "source": "冰岛移民局",
-        "url": "https://island.is/en/o/directorate-of-immigration/applications-and-forms",
         "summary": "Ísland.is er upplýsinga- og þjónustuveita opinberra aðila á Íslandi. Þar getur fólk og fyrirtæki fengið upplýsingar og notið margvíslegrar þjónustu hjá opinberum aðilum á einum stað í gegnum eina gátt.",
         "publishedAt": 1797307200000,
         "category": "visa",
